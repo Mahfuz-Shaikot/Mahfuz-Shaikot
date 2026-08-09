@@ -42,7 +42,7 @@ Open to **Freelance** & **Full-Time** Roles: **Remote Backend Engineer | System 
 ---
 
 ## 🟢 Live Production Systems
-[![FIRS](https://img.shields.io/badge/FIRS-007acc?logo=databricks&logoColor=white)](https://mahfuz-shaikot.github.io/Firearm_Information_and_Repository_System-FIRS/)
+[![FIRS](https://img.shields.io/badge/FIRS-007acc?logo=databricks&logoColor=white)](https://mahfuz-shaikot.github.io/Firearm-Information-and-Repository-System-FIRS/)
 [![Project 01 Portfolio](https://img.shields.io/badge/Frontend-5c6bc0?logo=codeclimate&logoColor=white)](https://mahfuz-shaikot.github.io/Project_01_Portfolio/)
 
 
