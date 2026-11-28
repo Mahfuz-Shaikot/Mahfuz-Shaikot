@@ -28,7 +28,7 @@ My system design mindset centers on a single mission:
 <br>
 
 Currently—
-*  Developing a **production-ready backend ecosystem** and secure data architecture for the [Firearm Information and Repository System (FIRS)](firs-bd.onrender.com).
+*  Developing a **production-ready backend ecosystem** and secure data architecture for the [Firearm Information and Repository System (FIRS)](https://firs-bd.onrender.com).
 *  Actively refining **data structures**, **algorithmic optimization**, and **competitive programming** capabilities on [CodeForces](https://codeforces.com/profile/Mahfuzul_Bashar_Shaikot).
 *  I’m analyzing high-throughput **automated logistics** in [Factorio](https://www.youtube.com/watch?v=vPdUjLqC15Q) and tactical **pattern recognition** on [Chess](https://www.chess.com/member/ghost_reboot).
 
